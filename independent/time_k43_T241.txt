@@ -1,0 +1,1 @@
+elapsed 4381 s, 4 threads
