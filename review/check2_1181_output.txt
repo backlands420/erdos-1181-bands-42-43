@@ -1,0 +1,5 @@
+table k=42 endpoints ok, maximisers q=[251, 251] OK
+table k=43 endpoints ok, maximisers q=[251] OK
+log k=42: 43124 entries, wrong 0, max q 251 at [4115670330287119274, 4115670330287119275], top counts [(251, 2), (239, 8), (233, 35), (229, 232)]
+log k=43: 52216 entries, wrong 0, max q 251 at [10506517855794121626], top counts [(251, 1), (241, 13), (239, 33), (233, 276)]
+problems 0
